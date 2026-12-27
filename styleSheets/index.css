@@ -159,3 +159,15 @@
   .highlight-grid { grid-template-columns: 1fr; margin: 22px 6% 40px; }
   .cta-row a { flex: 1 1 auto; justify-content: center; }
 }
+
+/* Featured projects section (homepage) */
+.featured-projects { padding: 26px 5% 0; }
+.featured-projects > h2 {
+  font-size: clamp(26px, 3.5vw, 34px); color: var(--brand);
+  margin: 0 0 4px; letter-spacing: -0.02em;
+}
+.featured-projects .highlight-grid { margin: 14px 0 64px; }
+@media (max-width: 640px) {
+  .featured-projects { padding: 22px 6% 0; }
+  .featured-projects .highlight-grid { margin: 12px 0 40px; }
+}

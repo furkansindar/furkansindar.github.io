@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Rationalization Agent</title>
+    <link rel="stylesheet" href="/styleSheets/main.css">
+    <link rel="stylesheet" href="styleSheets/project.css">
+</head>
+<body>
+    <header>
+        <h1>Application Rationalization Agent</h1>
+        <nav aria-label="Main Menu">
+            <ul role="menubar" aria-label="Main Menu">
+                <li role="none"><a href="/index.html" role="menuitem" aria-label="Home">Home</a></li>
+                <li role="none"><a href="/blog.html" role="menuitem" aria-label="Blog">blog</a></li>
+                <li role="none"><a href="/projects.html" role="menuitem" aria-label="Projects">Projects</a></li>
+                <li role="none"><a href="/travels.html" role="menuitem" aria-label="Travels">My Travels</a></li>
+                <li role="none"><a href="/about.html" role="menuitem" aria-label="About me">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-container">
+
+            <div class="project-description">
+                <h2>Application Rationalization Agent: NJIT AI Lab x Kyndryl</h2>
+                <p><strong>Role:</strong> AI Lead and Demo Lead, Team 2, Tuchman AI Studio, Fall 2026.</p>
+                <p>
+                    A company had 190 applications costing $22.8M a year. Many were duplicates from past acquisitions, some ran on unsupported software,
+                    and part of the business was being sold. The CIO needed to know what to do with each app.
+                    I led the AI side of the project and built an agent that answers that question in minutes instead of months.
+                </p>
+                <p>
+                    I designed and built a Python pipeline in 8 stages: clean the data, score each app, recommend an action, size the cost,
+                    plan the work in waves, write the explanations with AI, build a dashboard, and export the results.
+                    A key design choice: code does all the math, and the AI only writes explanations.
+                    Every number the AI writes is checked against the data, and if a sentence fails the check, it is replaced automatically.
+                </p>
+                <p>
+                    I turned our business analyst's rules into code: a 5-factor scoring model, 8 decision rules in priority order, and cost formulas,
+                    all in one config file so the team can change any assumption and rerun in seconds.
+                    The agent also flags 28 modernizations that would never pay back and shows the CIO two options instead of one.
+                </p>
+                <p>
+                    Results: a $6.28M one-time investment, $6.63M saved every year, and payback in under 12 months.
+                    26 quick wins cost $352k and return $1.79M a year, and the results matched our business analyst's Excel model on all 190 apps.
+                    I led the live demo, including a real-time "what if" scenario, at the December 11, 2026 Showcase.
+                </p>
+                <p><strong>Skills:</strong> Python, pandas, LLM integration (Claude), prompt design, AI guardrails, data cleaning, financial modeling, dashboard design, presenting to executives.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footerContent">
+        <a href="mailto:furkansindar33@gmail.com" aria-label="Email me at furkansindar33@gmail.com">furkansindar33@gmail.com</a>
+        <a href="https://www.instagram.com/furkan_sindar/" target="_blank" aria-label="Follow me on instagram">
+            Instagram
+            <img src="/images/Instagram_icon.png" alt="Instagram icon">
+        </a>
+        <a href="https://www.linkedin.com/in/furkan-sindar-065bb72b9/" target="_blank" aria-label="Follow me on linkedin">
+            Linkedin
+            <img src="/images/linkedin.png" alt="Linkedin icon">
+        </a>
+    </footer>
+</body>
+</html>

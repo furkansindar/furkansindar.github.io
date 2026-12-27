@@ -1,0 +1,212 @@
+/* Shared chrome: header, nav, footer, focus, skip link.
+   Palette kept from the original design; footer gradient darkened
+   so white text meets WCAG AA contrast (was 2.73:1, now 5.8:1+). */
+
+:root {
+  --brand: #803c2c;
+  --brand-2: #a44a35;
+  --ink: #2b2320;
+  --paper: #fef6f2;
+  --focus-ring: #803c2c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  /* room for the fixed footer so it never covers content */
+  padding-bottom: 84px;
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #f3cdbd;
+  color: #4a2115;
+}
+
+/* Skip link: first tab stop, visible on focus */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 2000;
+  padding: 12px 20px;
+  background: #fff;
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--brand);
+  border-radius: 0 0 10px 10px;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Visible keyboard focus everywhere */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+header a:focus-visible,
+footer a:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 6px var(--brand);
+}
+
+header {
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  padding: 24px 16px 14px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  color: #fff;
+  margin: 0 0 12px;
+  font-size: clamp(26px, 4vw, 32px);
+  letter-spacing: 0.02em;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+
+nav li {
+  margin: 0;
+}
+
+nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* comfortable tap target */
+  padding: 8px 14px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  border-radius: 8px 8px 0 0;
+  transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+nav a:hover {
+  color: #ffe9e1; /* 5.2:1 on the lighter gradient end */
+  border-bottom-color: #ffe9e1;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  border-bottom-color: #fff;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  color: #fff;
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 28px;
+  font-size: 15px;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 4px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.25s ease, transform 0.2s ease;
+}
+
+footer a:hover {
+  color: #ffe9e1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transform: translateY(-2px);
+}
+
+footer img {
+  width: 20px;
+  height: 20px;
+  margin-left: 6px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-bottom: 128px; /* footer wraps to two rows */
+  }
+
+  header {
+    padding-top: 18px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+
+  footer {
+    gap: 2px 18px;
+    padding: 10px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

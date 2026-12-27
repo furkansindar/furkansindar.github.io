@@ -1,45 +1,200 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="furkan">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Furkan Sindar</title>
-    <meta name="description" content="Selected projects by Furkan Sindar: accessible web builds, AI-powered products, voice assistants, and AI agents.">
-    <meta property="og:title" content="Projects | Furkan Sindar">
-    <meta property="og:description" content="Selected projects by Furkan Sindar: accessible web builds, AI-powered products, voice assistants, and AI agents.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://furkansindar.com/projects.html">
-    <meta property="og:image" content="https://furkansindar.com/images/honorpresentation.jpeg">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="/favicon.ico">    <link rel="stylesheet" href="styleSheets/tailwind.css">
+    <meta name="description" content="Projects and leadership by Furkan Sindar: AutoHub EV, the NJIT x Kyndryl application rationalization agent, NiiV Lab research, Student Senate and fellowships.">
+    <link rel="stylesheet" href="styleSheets/main.css">
+    <link rel="stylesheet" href="styleSheets/projects.css">
 </head>
-<body class="bg-base-200 text-slate-700 font-sans">
-    <a class="skip-link" href="#mainContent">Skip to main content</a>
-    <header class="bg-slate-800 text-white shadow-lg">
-        <h1 class="text-4xl font-bold text-white text-center pt-6 pb-2">Projects</h1>
-        <nav aria-label="Main Menu" id="site-nav"><noscript><ul role="menubar" aria-label="Main Menu"><li role="none"><a href="/" role="menuitem" aria-label="Home">Home</a></li><li role="none"><a href="/blog.html" role="menuitem" aria-label="Blog">Blog</a></li><li role="none"><a href="/projects.html" role="menuitem" aria-label="Projects">Projects</a></li><li role="none"><a href="/travels.html" role="menuitem" aria-label="My Travels">My Travels</a></li><li role="none"><a href="/about.html" role="menuitem" aria-label="About Me">About Me</a></li></ul></noscript></nav>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <h1>Projects</h1>
+        <nav aria-label="Main Menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+                 <li><a href="blog.html">blog</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="travels.html">My Travels</a></li>
+                <li><a href="about.html">About Me</a></li>
+        </ul>
+        </nav>
     </header>
-    <main id="mainContent" class="mx-auto px-4 py-8 max-w-7xl">
-            <h2 class="text-2xl font-bold mt-10 mb-4">Selected Projects</h2>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/inborn.html"><img class="w-full h-56 object-cover" src="projects/projectsimages/inborn/inborn-ev.png" width="1920" height="1280" alt="EV web app dashboard illustration"></a></figure><div class="card-body"><h2 class="card-title">AI-Powered EV Web App, Inborn GT Fellowship</h2><p>Product Manager for a cross-functional fellow team building an AI-powered EV web app for a simulated NYC dealership's EV division, from discovery through deployment over a 14-week cycle.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Product Management</span><span class="badge badge-outline">AI Product</span><span class="badge badge-outline">Figma</span><span class="badge badge-outline">Asana</span></div><div class="card-actions justify-end"><a href="/projects/inborn.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/voiceassistant.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/voiceassistant/voice-assistant.jpg" width="1200" height="800" loading="lazy" alt="Voice assistant illustration"></a></figure><div class="card-body"><h2 class="card-title">Voice Command Assistant (n8n + GPT-4)</h2><p>A voice-command automation assistant built with n8n and GPT-4 that takes spoken instructions and acts on them, including managing email through the Gmail API.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Automation</span><span class="badge badge-outline">n8n</span><span class="badge badge-outline">GPT-4</span><span class="badge badge-outline">Gmail API</span></div><div class="card-actions justify-end"><a href="/projects/voiceassistant.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/SipSuccess.html"><img class="w-full h-56 object-cover" src="images/honorpresentation.jpeg" width="1440" height="1920" loading="lazy" alt="sip success online project presentation"></a></figure><div class="card-body"><h2 class="card-title">Sip Success Online</h2><p>An accessible, culturally aware website for my own bubble tea business in the Philippines, built with input from the Wisconsin Council of the Blind. It won 1st place at the 2024 Honors Competition, earned the Honors Medallion, and was presented at the 2025 Upper Midwest Honors Conference in Minneapolis.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Web Development</span><span class="badge badge-outline">Accessibility</span><span class="badge badge-outline">HTML/CSS/JavaScript</span></div><div class="card-actions justify-end"><a href="/projects/SipSuccess.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/firstagent.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/aiagent/aiagent.png" width="1406" height="611" loading="lazy" alt="AI Agent workflow diagram showing Telegram trigger, transcription, OpenAI model, memory, Gmail, and Google Calendar tools"></a></figure><div class="card-body"><h2 class="card-title">AI Agent Assistant (Telegram + OpenAI)</h2><p>A personal AI assistant connected to OpenAI (4o mini via API) and deployed through Telegram. It supports both text and voice inputs (with transcription), and can perform basic productivity actions using Gmail and Google Calendar integrations with simple memory.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">AI Agents</span><span class="badge badge-outline">Telegram</span><span class="badge badge-outline">OpenAI API</span><span class="badge badge-outline">Gmail &amp; Calendar</span></div><div class="card-actions justify-end"><a href="/projects/firstagent.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/taskapi.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/madison/media-generation-task-api-0-7fe93bc7-f941-43ef-b08f-f537e990a803.webp" width="1920" height="1280" loading="lazy" alt="Task API illustration"></a></figure><div class="card-body"><h2 class="card-title">Task/User REST API (PHP)</h2><p>A Madison College coursework project: an authenticated PHP REST API for managing tasks, backed by MySQL. It serves JSON over HTTP, logs every request, and shows per-user usage statistics.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">PHP</span><span class="badge badge-outline">MySQL</span><span class="badge badge-outline">REST API</span><span class="badge badge-outline">PDO</span></div><div class="card-actions justify-end"><a href="/projects/taskapi.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/studentapi.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/madison/media-generation-student-api-0-7d7c6c7e-ebaf-4df6-a4f1-6c18833f14c5.webp" width="1920" height="1280" loading="lazy" alt="Student API illustration"></a></figure><div class="card-body"><h2 class="card-title">Student REST API + Guzzle Client (PHP)</h2><p>A Madison College coursework project: a PHP REST API for student records, plus a separate Guzzle client that runs the full create, read, update, and delete cycle against it.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">PHP</span><span class="badge badge-outline">MySQL</span><span class="badge badge-outline">REST API</span><span class="badge badge-outline">Guzzle</span></div><div class="card-actions justify-end"><a href="/projects/studentapi.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/blogcomments.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/madison/media-generation-blog-comments-0-1cac9c91-8e29-48f4-9d89-96031e8138e1.webp" width="1920" height="1280" loading="lazy" alt="Blog comment system illustration"></a></figure><div class="card-body"><h2 class="card-title">PHP Blog / Comment Management System</h2><p>A Madison College coursework project: a PHP and MySQL blog where visitors post comments shown as cards, and an admin page behind basic auth reviews and deletes them through a confirmation step.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">PHP</span><span class="badge badge-outline">MySQL</span><span class="badge badge-outline">Bootstrap</span></div><div class="card-actions justify-end"><a href="/projects/blogcomments.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/hotelnatoma.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/madison/media-generation-hotel-natoma-0-849bc82e-2405-47c8-8816-8720b548883e.webp" width="1920" height="1280" loading="lazy" alt="Hotel Natoma illustration"></a></figure><div class="card-body"><h2 class="card-title">Hotel Natoma</h2><p>A Madison College coursework project: a complete multi-page website for a fictional eco hotel in San Francisco, with shared navigation and footer loaded by JavaScript.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">HTML</span><span class="badge badge-outline">CSS</span><span class="badge badge-outline">JavaScript</span></div><div class="card-actions justify-end"><a href="/projects/hotelnatoma.html" class="btn btn-primary">Read More</a></div></div></article>
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/connected-care-2031.html"><img class="w-full h-56 object-cover" src="/projects/projectsimages/connected-care/connected-care-2031-cover.png" width="2500" height="1407" loading="lazy" alt="Connected Care 2031 cover slide: Nobody falls through the cracks"></a></figure><div class="card-body"><h2 class="card-title">Connected Care 2031</h2><p>A five-year AI vision for a regional healthcare network of 14 hospitals and 200 clinics: one connected system instead of four new tools, so nobody falls through the cracks.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">AI Strategy</span><span class="badge badge-outline">Healthcare</span><span class="badge badge-outline">Case Study</span><span class="badge badge-outline">Kyndryl AI Studio</span></div><div class="card-actions justify-end"><a href="/projects/connected-care-2031.html" class="btn btn-primary">Read More</a></div></div></article>
+    <main id="main-content" tabindex="-1">
+        <nav class="category-nav" aria-label="Categories">
+            <a href="#projects">Projects</a>
+            <a href="#leadership-fellowships">Leadership &amp; Fellowships</a>
+        </nav>
+        <section class="category" id="projects" aria-labelledby="projects-heading">
+            <h2 class="category-heading" id="projects-heading">Projects</h2>
+            <div class="main-content">
+            <div class="content">
+            <div class="text">
+                <h3>AutoHub EV: Product Manager, InBorn GT Fellowship</h3>
+                <p>As Product Manager Fellow in Cohort 1 of the InBorn GT Innovation Fellowship, I led a 7-person team building AutoHub EV, an AI-powered EV shopping web app for New York City. I wrote the PRD and feature specs, delivered the brand kit and mockups, and brought the product to a working end-to-end state with 109 automated tests passing. Launch is planned for January 15, 2027.</p>
             </div>
-            <h2 class="text-2xl font-bold mt-10 mb-4">Leadership &amp; Community</h2>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-<article class="card bg-base-100 shadow-xl hover:shadow-2xl hover:-translate-y-1 transition overflow-hidden"><figure><a href="/projects/ImYourSenator.html"><img class="w-full h-56 object-cover" src="projects/projectsimages/iamyoursenator/FurkanFlyer.jpg" width="1035" height="1600" loading="lazy" alt="I Am Your Senator flyer"></a></figure><div class="card-body"><h2 class="card-title">I Am Your Senator</h2><p>Born at the NACA Student Government Institute: personalized flyers with photos and QR codes linking to senators' blogs, pages, and emails, lowering the barrier between students and their representatives. Adopted by the Public Relations Committee and Executive Council as a permanent initiative.</p><div class="flex flex-wrap gap-2"><span class="badge badge-outline">Student Government</span><span class="badge badge-outline">Advocacy</span></div><div class="card-actions justify-end"><a href="/projects/ImYourSenator.html" class="btn btn-primary">Read More</a></div></div></article>
+            <a href="/projects/autohub-ev.html" class="read-more" aria-label="Read more about AutoHub EV: Product Manager, InBorn GT Fellowship">Read More</a>
             </div>
-    </main>
-    <footer id="site-footer" class="bg-slate-800 text-white p-6 mt-12 text-center"><noscript><a href="mailto:furkansindar33@gmail.com">furkansindar33@gmail.com</a><a href="https://www.instagram.com/furkan_sindar/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/furkan-sindar-065bb72b9/" target="_blank" rel="noopener">Linkedin</a></noscript></footer>
-    <script src="/components.js" defer></script>
+            <div class="content">
+            <div class="text">
+                <h3>Application Rationalization Agent: NJIT x Kyndryl</h3>
+                <p>As AI Lead and Demo Lead for Team 2 in the Tuchman AI Studio, I built a Python agent that scored 190 applications costing $22.8M a year and recommended what to do with each one. Code did the math, AI wrote the explanations, and every number was checked against the data. The plan saves an estimated $6.63M a year with payback in under 12 months. I led the live demo at the December 11, 2026 Showcase.</p>
+            </div>
+            <a href="/projects/kyndryl-agent.html" class="read-more" aria-label="Read more about Application Rationalization Agent: NJIT x Kyndryl">Read More</a>
+            </div>
+            <div class="content">
+            <div class="text">
+                <h3>NiiV Lab Research, NJIT</h3>
+                <p>As an undergraduate researcher in Dr. Aritra Dasgupta's NiiV Lab, I study how AI models read charts and explain evidence. I hand-labeled 60 climate chart claims and showed that many could be solved from the text alone, without the chart, and I proposed a new way to test whether models can combine a chart with its text.</p>
+            </div>
+            <a href="/projects/niiv-lab.html" class="read-more" aria-label="Read more about NiiV Lab Research, NJIT">Read More</a>
+            </div>
+            <div class="content">
+            <div class="text">
+                <h3>Sip Success Online Part I</h3>
+                <p>This project showcases an accessible and culturally aware website I built for my own bubble tea business in the Philippines. It won 1st place at the 2024 Honors Competition and was presented at the 2025 Upper Midwest Honors Conference.</p>
+            </div>
+            <div class="image"><img src="images/honorpresentation.jpeg"
+                    alt="Furkan presenting the Sip Success Online project" loading="lazy" decoding="async"></div>
+            <a href="/projects/SipSuccess.html" class="read-more" aria-label="Read more about Sip Success Online Part I">Read More</a>
+            </div>
+            <div class="content">
+            <div class="text">
+                <h3>Sip Success Online Part II</h3>
+                <p>This project focused on using digital tools to track the business impact of the website. It earned another A grade and led to receiving the Honors Medallion for completing two successful honors projects.</p>
+            </div>
+            <div class="image"><img src="images/medallion1.jpeg"
+                    alt="receiving the Honors Medallion after completing Part II of the Sip Success Online project." loading="lazy" decoding="async"></div>
+            <a href="/projects/SipSuccessPart2.html" class="read-more" aria-label="Read more about Sip Success Online Part II">Read More</a>
+            </div>
+            <div class="content">
+  <div class="text">
+    <h3>Sip Success Online Part III – UMHC Presentation</h3>
+    <p>
+      After winning 1st place in the 2024 Honors Competition, I was invited to present my project at the 2025 Upper Midwest Honors Conference (UMHC) in Minneapolis. This phase of the project highlighted my journey building an accessible website for visually impaired users and the broader impact it had on my growth as a student leader and community advocate.
+    </p>
+  </div>
+  <div class="image">
+    <img src="/projects/projectsimages/umhc/umhc1.jpeg" alt="Presenting my project at the UMHC conference" loading="lazy" decoding="async">
+  </div>
+  <a href="/projects/umhc.html" class="read-more" aria-label="Read more about Sip Success Online Part III – UMHC Presentation">Read More</a>
+    </div>
+            <div class="content">
+    <div class="text">
+      <h3>AI Agent Assistant (Telegram + OpenAI)</h3>
+      <p>
+        I built a beginner-level personal AI assistant connected to OpenAI (4o mini via API) and deployed through Telegram. 
+        It supports both text and voice inputs (with transcription), and can perform basic productivity actions using Gmail and Google Calendar integrations with simple memory.
+      </p>
+    </div>
+    <div class="image">
+      <img src="/projects/projectsimages/aiagent/aiagent.png"
+           alt="AI Agent workflow diagram showing Telegram trigger, transcription, OpenAI model, memory, Gmail, and Google Calendar tools" loading="lazy" decoding="async">
+    </div>
+    <a href="/projects/firstagent.html" class="read-more" aria-label="Read more about AI Agent Assistant (Telegram + OpenAI)">Read More</a>
+  </div>
+            <div class="content">
+  <div class="text">
+    <h3>IT Web Software Development Graduation</h3>
+    <p>
+      I completed my IT Web Software Development program at Madison College, marking an important milestone in my academic journey as an international student.
+      This achievement reflects the foundation I built through hands-on projects, consistent work, and real-world web development practice.
+    </p>
+  </div>
+  <div class="image">
+    <img src="/projects/graduation/graduation1.jpeg" alt="Graduation photo from IT Web Software Development program" loading="lazy" decoding="async">
+  </div>
+  <a href="/projects/graduation.html" class="read-more" aria-label="Read more about IT Web Software Development Graduation">Read More</a>
+  </div>
+            </div>
+        </section>
+        <section class="category" id="leadership-fellowships" aria-labelledby="leadership-fellowships-heading">
+            <h2 class="category-heading" id="leadership-fellowships-heading">Leadership &amp; Fellowships</h2>
+            <div class="main-content">
+            <div class="content">
+            <div class="text">
+                <h3>International Student Representative, NJIT Student Senate</h3>
+                <p>In December 2026, I was elected as the International Student Representative in the NJIT Student Senate. I want to be a bridge between international students and the university, working with the Office of Global Initiatives so student concerns reach the right people.</p>
+            </div>
+            <div class="image"><img src="projects/projectsimages/senate/senate-headshot.jpg"
+                    alt="Furkan Sindar in his NJIT Student Senate quarter-zip" loading="lazy" decoding="async"></div>
+            <a href="/projects/student-senate.html" class="read-more" aria-label="Read more about International Student Representative, NJIT Student Senate">Read More</a>
+            </div>
+            <div class="content">
+            <div class="text">
+                <h3>Agentic AI Foundations Fellow, Break Through Tech</h3>
+                <p>I was accepted into Break Through Tech's Agentic AI Foundations program for Winter 2027, covering AI agents with LangChain and LangGraph and a team portfolio project. My first-choice project area is small business. Kickoff is January 9, 2027.</p>
+            </div>
+            <a href="/projects/break-through-tech.html" class="read-more" aria-label="Read more about Agentic AI Foundations Fellow, Break Through Tech">Read More</a>
+            </div>
+            <div class="content">
+              <div class="text">
+                <h3>NACA Student Government Institute</h3>
+                <p>
+                  I participated in the NACA Student Government Institute held at Marian University, Indiana, with fellow senators and our VP. The experience not only helped strengthen our team but also gave me insight into how other student governments function across the U.S. I learned about leadership, advocacy, and ways to support international students better.
+                </p>
+              </div>
+              <div class="image">
+                <img src="projects/projectsimages/NACA/naca1.jpeg" alt="Group photo from NACA Institute" loading="lazy" decoding="async">
+              </div>
+              <a href="/projects/naca.html" class="read-more" aria-label="Read more about NACA Student Government Institute">Read More</a>
+            </div>
+            <div class="content">
+                <div class="text">
+                    <h3>I Am Your Senator</h3>
+                    <p>
+                      This campaign was born at the NACA Student Government Institute. The idea was to help students recognize and connect with their senators through personalized flyers that included photos and QR codes. These QR codes linked to senators’ blogs, Senate pages, or emails, lowering barriers to communication and making feedback easier. The project was later adopted by the Public Relations Committee and Executive Council, becoming a permanent initiative for all senators.
+                    </p>
+                </div>
+                <div class="image">
+                    <img src="projects/projectsimages/iamyoursenator/FurkanFlyer.png" alt="I Am Your Senator flyer" loading="lazy" decoding="async">
+                </div>
+                <a href="/projects/ImYourSenator.html" class="read-more" aria-label="Read more about I Am Your Senator">Read More</a>
+            </div>
+            <div class="content">
+  <div class="text">
+    <h3>Wisconsin Student Government Meeting (WSG)</h3>
+    <p>
+      I joined a statewide Wisconsin Student Government meeting where student representatives collaborated on shared priorities.
+      We discussed international-student support, sustainability, and mental health, and worked to highlight ideas that can make Wisconsin more international-student-friendly.
+    </p>
+  </div>
+  <div class="image">
+    <img src="/projects/projectsimages/wsgmeeting-1/wsggrouppicture.jpeg"
+           alt="Group photo from the Wisconsin Student Government meeting" loading="lazy" decoding="async">
+  </div>
+    <a href="/projects/wsg1.html" class="read-more" aria-label="Read more about Wisconsin Student Government Meeting (WSG)">Read More</a>
+  </div>
+            <div class="content">
+  <div class="text">
+    <h3>365 Leadership Summit</h3>
+    <p>
+      I attended the 365 Leadership Summit in Madison through support from my IETC office. The experience helped me learn practical leadership skills,
+      connect with community leaders, and reflect on how I can strengthen student advocacy and communication.
+    </p>
+  </div>
+  <div class="image">
+    <img src="/projects/projectsimages/365leadership/365leadership1.jpeg"
+           alt="365 Leadership Summit sign and event branding" loading="lazy" decoding="async">
+  </div>
+  <a href="/projects/365leadership.html" class="read-more" aria-label="Read more about 365 Leadership Summit">Read More</a>
+</div>
+            </div>
+        </section>
+        </main>
+    <footer id="footerContent">
+        <a href="mailto:furkansindar33@gmail.com" aria-label="Email me at furkansindar33@gmail.com">furkansindar33@gmail.com</a>
+        <a href="https://www.instagram.com/furkan_sindar/" target="_blank" rel="noopener noreferrer" aria-label="Follow me on Instagram (opens in a new tab)">
+            Instagram
+            <img src="images/Instagram_icon.png" alt="" aria-hidden="true">
+        </a>
+        <a href="https://www.linkedin.com/in/furkan-sindar-065bb72b9/" target="_blank" rel="noopener noreferrer"
+            aria-label="Follow me on LinkedIn (opens in a new tab)">
+            Linkedin
+            <img src="images/linkedin.png" alt="" aria-hidden="true">
+        </a>
+    </footer>
 </body>
 </html>

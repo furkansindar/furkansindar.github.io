@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Buddy</title>
+    <meta name="description" content="Budget Buddy: a Python budget planner and spending tracker built for DS100 Data Science at NJIT, using Numbeo cost data for 2,063 cities.">
+    <link rel="stylesheet" href="/styleSheets/main.css">
+    <link rel="stylesheet" href="styleSheets/project.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <h1>Budget Buddy</h1>
+        <nav aria-label="Main Menu">
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/blog.html">Blog</a></li>
+                <li><a href="/projects.html">Projects</a></li>
+                <li><a href="/travels.html">My Travels</a></li>
+                <li><a href="/about.html">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="project-container">
+            <div class="project-description">
+                <h2>Budget Buddy: Budget Planner and Spending Tracker</h2>
+                <p><strong>Course:</strong> DS100 Data Science, NJIT, Fall 2026. Team of 3.</p>
+                <p>
+                    Budget Buddy is a Python program that helps someone plan a realistic monthly budget based on what things
+                    actually cost in their city, then track their spending against it. It uses a Kaggle dataset of average
+                    prices in 4,956 cities (from Numbeo) as a benchmark.
+                </p>
+                <p>
+                    The user picks a city and enters their income. The program calculates the city's average monthly cost of
+                    food, rent and transit, suggests a monthly and weekly budget (rent, food, transit, savings, other), and
+                    adjusts it when the city's costs are higher than the standard split. It also checks whether the income
+                    covers the city's costs. The user logs expenses with dates, and the program merges them with the budget
+                    and flags categories that are near or over budget.
+                </p>
+                <h3>Machine learning</h3>
+                <ul>
+                    <li>A LinearRegression model projects end-of-month spending from daily spending.</li>
+                    <li>A second LinearRegression across 2,063 cities shows that each extra $100 of average salary goes with about $27 more rent.</li>
+                    <li>KMeans groups the cities into four cost tiers, from Low to Very High.</li>
+                </ul>
+                <p>The program produces five visualizations and a text report with all results.</p>
+                <h3>My role</h3>
+                <p>
+                    I owned the data and budget side of the program. I cleaned the dataset from 4,956 to 2,063 cities with
+                    complete data, mapped its coded columns (x1-x55) to readable names, and built the city cost model, the
+                    budget planner and the budget pie chart.
+                </p>
+                <p>
+                    I set up the team's shared workflow so everyone's parts would fit together, then tested the merged version
+                    before submission. I found a crash at startup and calculation errors, then integrated everyone's work into
+                    one final, working, fully documented version. I also wrote the report's project goals and run instructions
+                    and handled the final submission.
+                </p>
+                <p><strong>Tools:</strong> Python, pandas, NumPy, Matplotlib, scikit-learn, Google Drive.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footerContent">
+        <a href="mailto:furkansindar33@gmail.com" aria-label="Email me at furkansindar33@gmail.com">furkansindar33@gmail.com</a>
+        <a href="https://www.instagram.com/furkan_sindar/" target="_blank" rel="noopener" aria-label="Follow me on Instagram (opens in a new tab)">
+            Instagram
+            <img src="/images/Instagram_icon.png" alt="" aria-hidden="true">
+        </a>
+        <a href="https://www.linkedin.com/in/furkansindar/" target="_blank" rel="noopener" aria-label="Follow me on LinkedIn (opens in a new tab)">
+            LinkedIn
+            <img src="/images/linkedin.png" alt="" aria-hidden="true">
+        </a>
+    </footer>
+</body>
+</html>
